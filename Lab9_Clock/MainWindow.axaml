@@ -1,0 +1,21 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lab9_Clock.MainWindow"
+        Title="Лаб. раб. N9. Ст. гр. КН-21 Жигуіна Ю. А."
+        Width="500" Height="520"
+        WindowStartupLocation="CenterScreen"
+        Background="#FFFFFF">
+    
+    <Grid RowDefinitions="Auto,*">
+        <TextBlock Name="DigitalTimeLabel" Text="00:00:00" FontSize="18" Foreground="#000000" FontWeight="Bold" Margin="15" HorizontalAlignment="Left"/>
+        
+        <Canvas Name="ClockCanvas" Grid.Row="1" Width="400" Height="400" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Ellipse Width="380" Height="380" Stroke="#000000" StrokeThickness="4" Canvas.Left="10" Canvas.Top="10"/>
+            <Ellipse Width="12" Height="12" Fill="#000000" Canvas.Left="194" Canvas.Top="194"/>
+            
+            <Line Name="HourHand" Stroke="#000000" StrokeThickness="6" StrokeLineCap="Round" StartPoint="200,200" EndPoint="200,110"/>
+            <Line Name="MinuteHand" Stroke="#000000" StrokeThickness="4" StrokeLineCap="Round" StartPoint="200,200" EndPoint="200,70"/>
+            <Line Name="SecondHand" Stroke="#000000" StrokeThickness="2" StrokeLineCap="Round" StartPoint="200,200" EndPoint="200,50"/>
+        </Canvas>
+    </Grid>
+</Window>
